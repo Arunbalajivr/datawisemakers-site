@@ -1,0 +1,1 @@
+function e(){document.querySelectorAll(`[data-kfit]`).forEach(e=>{let t=e.parentElement;if(!t.clientWidth)return;let n=Number(e.dataset.kzoom)||1,r=Number(e.dataset.kpad??24),i=Math.min(n,(t.clientWidth-r)/e.offsetWidth,(t.clientHeight-r)/e.offsetHeight);e.style.transform=`translate(-50%, -50%) scale(${i})`})}e(),new ResizeObserver(e).observe(document.body);

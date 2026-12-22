@@ -1,0 +1,737 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Data Wise Makers | Free Power Apps components, formulas and tools</title><meta name="description" content="Free Power Apps components, formulas and tools for Power Automate, Dataverse and SharePoint. Copy, paste and get on with your app. No sign-up."><link rel="canonical" href="https://datawisemakers.com/"><!-- Link previews (LinkedIn, X, Teams...) --><meta property="og:type" content="website"><meta property="og:site_name" content="Data Wise Makers"><meta property="og:title" content="Data Wise Makers"><meta property="og:description" content="Free Power Apps components, formulas and tools for Power Automate, Dataverse and SharePoint. Copy, paste and get on with your app. No sign-up."><meta property="og:url" content="https://datawisemakers.com/"><meta property="og:image" content="https://datawisemakers.com/og/home.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Data Wise Makers"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datawisemakers.com/og/home.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Data Wise Makers","description":"Free Power Apps components, formulas and tools for Power Automate, Dataverse and SharePoint. Copy, paste and get on with your app. No sign-up.","url":"https://datawisemakers.com/","publisher":{"@type":"Organization","name":"Data Wise Makers","url":"https://datawisemakers.com/","sameAs":[]}}</script><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Data Wise Makers blog" href="/feed.xml"><link rel="sitemap" href="/sitemap-index.xml"><meta name="theme-color" content="#0a1931"><!-- Font: Inter from Google Fonts (free) --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><script>
+      // Light or dark: follows the visitor's system until they use the switch in the header. Runs before first paint.
+      (() => {
+        const system = matchMedia("(prefers-color-scheme: dark)");
+        const apply = () => {
+          let saved = null;
+          try { saved = localStorage.getItem("theme"); } catch {}
+          const dark = saved ? saved === "dark" : system.matches;
+          document.documentElement.dataset.theme = dark ? "dark" : "light";
+        };
+        apply();
+        system.addEventListener("change", apply);
+      })();
+    </script><link rel="stylesheet" href="/_astro/BaseLayout.DcKncCn2.css"><link rel="stylesheet" href="/_astro/Shell.C_apbIdw.css"></head><body><a class="dw-skip" href="#main">Skip to content</a><header class="dw-header"><div class="dw-header__in"><a class="dw-brand" href="/"><img src="/assets/logo.svg" alt="" width="40" height="40"><span>Data Wise Makers</span></a><nav class="dw-nav" aria-label="Main"><a href="/ui-kit/">Components</a><a href="/tools/">Tools</a><a href="/formula-reference/">Formulas</a><a href="/blog/">Blog</a><a href="#about">About us</a></nav><div class="dw-header__tools"><button type="button" class="dw-tool dw-search-btn" data-search-open aria-label="Search" aria-keyshortcuts="Control+K Meta+K"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg><span>Search</span></button><button type="button" class="dw-tool" data-theme-toggle aria-label="Switch between light and dark"><svg class="is-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"></path></svg><svg class="is-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"></path></svg></button><button type="button" class="dw-tool dw-menu-btn" popovertarget="dw-menu">Menu</button></div></div><nav class="dw-menu" id="dw-menu" popover aria-label="Menu"><a href="/ui-kit/">Components</a><a href="/tools/">Tools</a><a href="/formula-reference/">Formulas</a><a href="/blog/">Blog</a><a href="#about">About us</a></nav></header><main id="main" tabindex="-1"><section class="hero"><div class="hero__in"><div class="hero__text"><h1>Stop rebuilding <span class="nowrap">the same button.</span> <span class="nowrap">Copy it.</span></h1><p class="hero__lead">Free components, formulas and tools for Power Apps, Power Automate, Dataverse and SharePoint. No sign-up.</p><form class="finder" role="search" data-finder><label for="finder-q">What do you need?</label><input id="finder-q" type="search" placeholder="Try: date picker" autocomplete="off" spellcheck="false"><div class="finder__results" data-finder-results hidden></div><p class="dw-sr" aria-live="polite" data-finder-status></p><div class="finder__popular" role="group" aria-label="Popular searches"><button type="button" data-finder-pick>Date picker</button><button type="button" data-finder-pick>Patch</button><button type="button" data-finder-pick>Trigger</button><button type="button" data-finder-pick>SharePoint list</button></div></form></div><div class="try" style="--k-font:'Segoe UI', 'Segoe UI Web (West European)', system-ui, -apple-system, sans-serif;--k-Primary1:#1D4ED8;--k-Primary2:#EEF3FD;--k-Primary3:#56627A;--k-Secondary1:#0A1931;--k-Secondary2:#EEF3FB;--k-Secondary3:#F5F8FD;--k-Accent1:#E3EBFB;--k-Accent2:#F97316;--k-Accent3:#0C8A7F;--k-TextColor:#15213A;--k-Fill:#FFFFFF;--k-BackgroundFill:#EEF3FB;--k-BorderColor:#C3CEE0;--k-HoverFill:#E3EBFB;--k-HoverBorderColor:#9BB4EE;--k-PressedFill:#C9D8F8;--k-PressedBorderColor:#5B7FE0;--k-DisabledColor:#66738A;--k-DisabledFill:#F0F3F8;--k-SelectedColor:#FFFFFF;--k-SelectedFill:#1D4ED8;--k-ErrorColor:#B42318;--k-WarningColor:#C2410C;--k-SuccessColor:#166534;--k-s1:#E3EBFB;--k-sf1:#1E40AF;--k-s2:#FBE0DC;--k-sf2:#A32015;--k-s3:#FDE6CC;--k-sf3:#8A3B08;--k-s4:#ECEFF5;--k-sf4:#46536B;--k-s5:#DCF1E3;--k-sf5:#17633A;--k-s6:#D8EFEC;--k-sf6:#0B6A62;--k-s7:#F3DFEA;--k-sf7:#8C3465;--k-hex-ImageFill:#56627A;--k-hex-IconFill:#56627A;--k-hex-TextColor:#15213A;--k-hex-RequiredIconColor:#B42318;--k-hex-Primary1:#1D4ED8;--k-hex-Primary2:#EEF3FD;--k-hex-Primary3:#56627A;--k-hex-Secondary1:#0A1931;--k-hex-Secondary2:#EEF3FB;--k-hex-Secondary3:#F5F8FD;--k-hex-Accent1:#E3EBFB;--k-hex-Accent2:#F97316;--k-hex-Accent3:#0C8A7F;--k-hex-Red:#B42318;--k-hex-SuccessColor:#166534;--k-hex-WarningColor:#C2410C;--k-hex-ErrorColor:#B42318;--k-hex-White:#FFFFFF;--k-hex-GrayMedium:#66738A;--k-hex-GrayMediumLight:#C3CEE0;--k-hex-GrayDark:#0A1931;--k-hex-Black:#000000"><div class="try__tabs" role="group" aria-label="Choose a component"><button type="button" data-try="button" aria-pressed="true">Button</button><button type="button" data-try="date-picker" aria-pressed="false">Date picker</button><button type="button" data-try="status-pill" aria-pressed="false">Status</button><button type="button" data-try="confirm-dialog" aria-pressed="false">Dialog</button></div><div class="try__stage" aria-hidden="true"><div class="try__part" data-try-panel="button"><div class="fit" data-kfit data-kzoom="1.4" style="width:360px;height:140px"><div style="box-sizing:border-box;position:relative;flex-shrink:0;width:180px;height:40px;overflow:hidden" data-k="nConAction"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:var(--k-Primary1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-SelectedColor);padding:0px 8px 0px 30px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnAction">New request</div><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:14px;top:10px;width:20px;height:20px;display:flex;overflow:hidden" data-k="imgActionIcon"><svg width='100%' height='100%' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' style='stroke:var(--k-hex-White)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 5v14M5 12h14'/></svg></div></div></div></div><div class="try__part" data-try-panel="date-picker" data-off><div class="fit" data-kfit data-kzoom="1" style="width:420px;height:460px"><div style="box-sizing:border-box;position:relative;flex-shrink:0;width:340px;height:420px;overflow:hidden" data-k="nConDatePicker"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:324px;height:22px;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblDateLabel"><span>Needed by</span></div><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:26px;width:324px;height:38px;background:var(--k-Fill);border:1px solid var(--k-Primary1);border-radius:4px;display:flex;flex-direction:row;gap:8px;align-items:center;justify-content:flex-start;flex-wrap:nowrap;padding:0px 8px 0px 8px;overflow:hidden" data-k="hConDateField"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblDateValue"><span>12 Nov 2026</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:20px;height:20px;display:flex;overflow:hidden" data-k="imgDateIcon"><svg width='100%' height='100%' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' style='stroke:var(--k-hex-Primary3)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='5.5' width='16' height='14.5' rx='2.2'/><path d='M4 10h16M8.5 3.5v4M15.5 3.5v4'/></svg></div></div><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:26px;width:324px;height:38px;background:transparent;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:14pt;font-weight:600;color:transparent;padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnDateField" title="Needed by"></div><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:72px;width:324px;height:330px;background:var(--k-Fill);border:1px solid var(--k-BorderColor);border-radius:8px;display:flex;flex-direction:column;gap:4px;align-items:stretch;justify-content:flex-start;flex-wrap:nowrap;padding:8px 8px 8px 8px;overflow:hidden" data-k="vConCalendar"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;height:40px;align-self:stretch;display:flex;flex-direction:row;gap:4px;align-items:center;justify-content:flex-start;flex-wrap:nowrap;overflow:hidden" data-k="hConCalendarHead"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:32px;height:32px;padding:6px 6px 6px 6px;display:flex;overflow:hidden" data-k="imgCalendarPrev"><svg width='100%' height='100%' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' style='stroke:var(--k-hex-TextColor)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M14.5 5.5L8 12l6.5 6.5'/></svg></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:14pt;font-weight:600;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblCalendarMonth"><span>November 2026</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:32px;height:32px;padding:6px 6px 6px 6px;display:flex;overflow:hidden" data-k="imgCalendarNext"><svg width='100%' height='100%' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' style='stroke:var(--k-hex-TextColor)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M9.5 5.5L16 12l-6.5 6.5'/></svg></div></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;height:24px;align-self:stretch;display:flex;flex-direction:row;gap:0;align-items:center;justify-content:flex-start;flex-wrap:nowrap;overflow:hidden" data-k="hConCalendarWeekdays"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-Primary3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblWeekday1"><span>Mo</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-Primary3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblWeekday2"><span>Tu</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-Primary3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblWeekday3"><span>We</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-Primary3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblWeekday4"><span>Th</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-Primary3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblWeekday5"><span>Fr</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-Primary3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblWeekday6"><span>Sa</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-Primary3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblWeekday7"><span>Su</span></div></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-height:0;align-self:stretch;display:flex;flex-direction:row;flex-wrap:wrap;align-content:flex-start;gap:0;padding:0;overflow:hidden" data-k="galCalendarDays"><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-DisabledColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">26</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-DisabledColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">27</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-DisabledColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">28</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-DisabledColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">29</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-DisabledColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">30</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-DisabledColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">31</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">1</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">2</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid var(--k-Primary1);border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">3</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">4</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">5</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">6</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">7</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">8</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">9</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">10</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">11</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:var(--k-SelectedFill);border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-SelectedColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">12</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">13</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">14</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">15</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">16</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">17</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">18</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">19</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">20</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">21</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">22</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">23</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">24</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">25</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">26</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">27</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">28</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">29</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">30</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-DisabledColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">1</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-DisabledColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">2</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-DisabledColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">3</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-DisabledColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">4</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-DisabledColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">5</div></div><div style="position:relative;flex:0 0 auto;width:calc((100% - 0px) / 7);height:38px"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:calc(( 100% - 34px ) / 2);top:2px;width:34px;height:34px;background:transparent;border:1px solid transparent;border-radius:17px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-DisabledColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnCalendarDay">6</div></div></div></div></div></div></div><div class="try__part" data-try-panel="status-pill" data-off><div class="try__pills"><div style="box-sizing:border-box;position:relative;flex-shrink:0;width:110px;height:26px;background:var(--k-s4);border-radius:13px;display:flex;flex-direction:row;gap:0;align-items:center;justify-content:center;flex-wrap:nowrap;padding:0px 8px 0px 8px;overflow:hidden" data-k="hConStatusPill"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-sf4);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblStatusPill"><span style="overflow:hidden;text-overflow:ellipsis">Draft</span></div></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;width:110px;height:26px;background:var(--k-s3);border-radius:13px;display:flex;flex-direction:row;gap:0;align-items:center;justify-content:center;flex-wrap:nowrap;padding:0px 8px 0px 8px;overflow:hidden" data-k="hConStatusPill"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-sf3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblStatusPill"><span style="overflow:hidden;text-overflow:ellipsis">Waiting</span></div></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;width:110px;height:26px;background:var(--k-s5);border-radius:13px;display:flex;flex-direction:row;gap:0;align-items:center;justify-content:center;flex-wrap:nowrap;padding:0px 8px 0px 8px;overflow:hidden" data-k="hConStatusPill"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-sf5);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblStatusPill"><span style="overflow:hidden;text-overflow:ellipsis">Approved</span></div></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;width:110px;height:26px;background:var(--k-s2);border-radius:13px;display:flex;flex-direction:row;gap:0;align-items:center;justify-content:center;flex-wrap:nowrap;padding:0px 8px 0px 8px;overflow:hidden" data-k="hConStatusPill"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-sf2);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblStatusPill"><span style="overflow:hidden;text-overflow:ellipsis">Rejected</span></div></div></div></div><div class="try__part" data-try-panel="confirm-dialog" data-off><div class="fit" data-kfit data-kzoom="1" style="width:640px;height:380px"><div style="box-sizing:border-box;position:relative;flex-shrink:0;width:640px;height:380px;background:rgba(20, 28, 38, 0.45);overflow:hidden" data-k="nConConfirmOverlay"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:130px;top:90px;width:380px;height:200px;background:var(--k-Fill);border-radius:8px;display:flex;flex-direction:column;gap:8px;align-items:stretch;justify-content:flex-start;flex-wrap:nowrap;padding:24px 24px 24px 24px;overflow:hidden;box-shadow:0 4px 14px rgba(20, 30, 45, 0.14)" data-k="vConConfirmDialog"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;height:30px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:16pt;font-weight:600;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblConfirmTitle"><span>Delete this request?</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-height:0;align-self:stretch;display:flex;align-items:flex-start;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-Primary3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblConfirmMessage"><span>The request and its attachments will be removed. This can’t be undone.</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;height:36px;align-self:stretch;display:flex;flex-direction:row;gap:8px;align-items:center;justify-content:flex-end;flex-wrap:nowrap;overflow:hidden" data-k="hConConfirmActions"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:100px;height:34px;background:var(--k-Fill);border:1px solid var(--k-BorderColor);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-TextColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnConfirmCancel">Cancel</div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:110px;height:34px;background:var(--k-ErrorColor);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-SelectedColor);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnConfirmOk">Delete</div></div></div></div></div></div></div><div class="try__code" data-try-panel="button"><pre class="code">- nConAction:
+    Control: GroupContainer@1.5.0
+    Variant: ManualLayout
+    Properties:
+      DropShadow: =DropShadow.None
+      Height: =40
+      Width: =180
+      X: =0<span class="try__rest">
+… and 51 more lines</span></pre><div class="try__foot"><p>Paste it into Power Apps Studio.<br><a href="/ui-kit/button/">Options and first-time setup</a></p><button type="button" class="dw-copy dw-copy--main" data-copy-from="yaml-button"><span>Copy YAML</span><span>Copied</span></button></div><script type="text/plain" id="yaml-button">- nConAction:
+    Control: GroupContainer@1.5.0
+    Variant: ManualLayout
+    Properties:
+      DropShadow: =DropShadow.None
+      Height: =40
+      Width: =180
+      X: =0
+      Y: =0
+    Children:
+      - btnAction:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderColor: =Self.Fill
+            BorderThickness: =0
+            Color: =fxColorConfigs.SelectedColor
+            DisabledBorderColor: =fxColorConfigs.DisabledFill
+            DisabledColor: =fxColorConfigs.DisabledColor
+            DisabledFill: =fxColorConfigs.DisabledFill
+            DisplayMode: =If(lclSaving, DisplayMode.Disabled, DisplayMode.Edit)
+            Fill: =fxColorConfigs.Primary1
+            FocusedBorderColor: =fxColorConfigs.Secondary1
+            FocusedBorderThickness: =fxTextConfigs.BorderThickness.Regular
+            Font: =fxTextConfigs.Font
+            FontWeight: =FontWeight.Semibold
+            Height: =Parent.Height
+            HoverBorderColor: =Self.BorderColor
+            HoverColor: =Self.Color
+            HoverFill: =ColorFade(fxColorConfigs.Primary1, -15%)
+            OnSelect: |-
+              =UpdateContext({ lclSaving: true });
+              // your action here
+              UpdateContext({ lclSaving: false })
+            PaddingBottom: =0
+            PaddingLeft: =30
+            PaddingRight: =fxTextConfigs.Padding.Small
+            PaddingTop: =0
+            PressedBorderColor: =Self.BorderColor
+            PressedColor: =Self.Color
+            PressedFill: =ColorFade(Self.Fill, -20%)
+            RadiusBottomLeft: =Self.RadiusTopLeft
+            RadiusBottomRight: =Self.RadiusTopLeft
+            RadiusTopLeft: =fxTextConfigs.BorderRadius.Medium
+            RadiusTopRight: =Self.RadiusTopLeft
+            Size: =fxTextConfigs.Size.Small
+            Text: ="New request"
+            Width: =Parent.Width
+            X: =0
+            Y: =0
+      - imgActionIcon:
+          Control: Image@2.2.3
+          Properties:
+            Height: =20
+            Image: ="data:image/svg+xml;utf8," & EncodeUrl("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='" & fxColorConfigs.HexColors.White & "' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 5v14M5 12h14'/></svg>")
+            OnSelect: =Select(btnAction)
+            Visible: =true
+            Width: =20
+            X: =14
+            Y: =10</script></div><div class="try__code" data-try-panel="date-picker" hidden><pre class="code">- nConDatePicker:
+    Control: GroupContainer@1.5.0
+    Variant: ManualLayout
+    Properties:
+      DropShadow: =DropShadow.None
+      Height: =If(lclShowDatePicker, 420, 70)
+      Width: =340
+      X: =0<span class="try__rest">
+… and 374 more lines</span></pre><div class="try__foot"><p>Paste it into Power Apps Studio.<br><a href="/ui-kit/date-picker/">Options and first-time setup</a></p><button type="button" class="dw-copy dw-copy--main" data-copy-from="yaml-date-picker"><span>Copy YAML</span><span>Copied</span></button></div><script type="text/plain" id="yaml-date-picker">- nConDatePicker:
+    Control: GroupContainer@1.5.0
+    Variant: ManualLayout
+    Properties:
+      DropShadow: =DropShadow.None
+      Height: =If(lclShowDatePicker, 420, 70)
+      Width: =340
+      X: =0
+      Y: =0
+    Children:
+      - lblDateLabel:
+          Control: Label@2.5.1
+          Properties:
+            Color: =fxColorConfigs.TextColor
+            Font: =fxTextConfigs.Font
+            FontWeight: =FontWeight.Semibold
+            Height: =22
+            PaddingBottom: =0
+            PaddingLeft: =0
+            PaddingRight: =0
+            PaddingTop: =0
+            Size: =fxTextConfigs.Size.Small
+            Text: ="Needed by"
+            VerticalAlign: =VerticalAlign.Middle
+            Width: =324
+            X: =0
+            Y: =0
+      - hConDateField:
+          Control: GroupContainer@1.5.0
+          Variant: AutoLayout
+          Properties:
+            BorderColor: =If(lclShowDatePicker, fxColorConfigs.Primary1, fxColorConfigs.BorderColor)
+            BorderThickness: =fxTextConfigs.BorderThickness.Thin
+            DropShadow: =DropShadow.None
+            Fill: =fxColorConfigs.Fill
+            Height: =38
+            LayoutAlignItems: =LayoutAlignItems.Center
+            LayoutDirection: =LayoutDirection.Horizontal
+            LayoutGap: =fxTextConfigs.Padding.Small
+            LayoutJustifyContent: =LayoutJustifyContent.Start
+            PaddingBottom: =0
+            PaddingLeft: =fxTextConfigs.Padding.Small
+            PaddingRight: =fxTextConfigs.Padding.Small
+            PaddingTop: =0
+            RadiusBottomLeft: =Self.RadiusTopLeft
+            RadiusBottomRight: =Self.RadiusTopLeft
+            RadiusTopLeft: =fxTextConfigs.BorderRadius.Small
+            RadiusTopRight: =Self.RadiusTopLeft
+            Width: =324
+            X: =0
+            Y: =26
+          Children:
+            - lblDateValue:
+                Control: Label@2.5.1
+                Properties:
+                  AlignInContainer: =AlignInContainer.Stretch
+                  Color: =fxColorConfigs.TextColor
+                  FillPortions: =1
+                  Font: =fxTextConfigs.Font
+                  FontWeight: =FontWeight.Normal
+                  LayoutMinHeight: =0
+                  LayoutMinWidth: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =fxTextConfigs.Size.Small
+                  Text: =If(IsBlank(lclSelectedDate), "Pick a date", Text(lclSelectedDate, "dd mmm yyyy"))
+                  VerticalAlign: =VerticalAlign.Middle
+            - imgDateIcon:
+                Control: Image@2.2.3
+                Properties:
+                  AlignInContainer: =AlignInContainer.SetByContainer
+                  FillPortions: =0
+                  Height: =20
+                  Image: ="data:image/svg+xml;utf8," & EncodeUrl("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='" & fxColorConfigs.HexColors.Primary3 & "' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='5.5' width='16' height='14.5' rx='2.2'/><path d='M4 10h16M8.5 3.5v4M15.5 3.5v4'/></svg>")
+                  Width: =20
+      - btnDateField:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderColor: =Self.Fill
+            BorderThickness: =0
+            Color: =Color.Transparent
+            DisabledBorderColor: =fxColorConfigs.DisabledFill
+            DisabledColor: =fxColorConfigs.DisabledColor
+            DisabledFill: =fxColorConfigs.DisabledFill
+            Fill: =Color.Transparent
+            FocusedBorderColor: =fxColorConfigs.Secondary1
+            FocusedBorderThickness: =fxTextConfigs.BorderThickness.Regular
+            Font: =fxTextConfigs.Font
+            FontWeight: =FontWeight.Semibold
+            Height: =38
+            HoverBorderColor: =Self.BorderColor
+            HoverColor: =Self.Color
+            HoverFill: =Color.Transparent
+            OnSelect: |-
+              =UpdateContext({ lclShowDatePicker: !lclShowDatePicker })
+            PressedBorderColor: =Self.BorderColor
+            PressedColor: =Self.Color
+            PressedFill: =Color.Transparent
+            Size: =fxTextConfigs.Size.Regular
+            Text: =""
+            Tooltip: ="Needed by"
+            Width: =324
+            X: =0
+            Y: =26
+      - vConCalendar:
+          Control: GroupContainer@1.5.0
+          Variant: AutoLayout
+          Properties:
+            BorderColor: =fxColorConfigs.BorderColor
+            BorderThickness: =fxTextConfigs.BorderThickness.Thin
+            DropShadow: =DropShadow.None
+            Fill: =fxColorConfigs.Fill
+            Height: =330
+            LayoutAlignItems: =LayoutAlignItems.Stretch
+            LayoutDirection: =LayoutDirection.Vertical
+            LayoutGap: =fxTextConfigs.Padding.Tiny
+            LayoutJustifyContent: =LayoutJustifyContent.Start
+            PaddingBottom: =fxTextConfigs.Padding.Small
+            PaddingLeft: =fxTextConfigs.Padding.Small
+            PaddingRight: =fxTextConfigs.Padding.Small
+            PaddingTop: =fxTextConfigs.Padding.Small
+            RadiusBottomLeft: =Self.RadiusTopLeft
+            RadiusBottomRight: =Self.RadiusTopLeft
+            RadiusTopLeft: =fxTextConfigs.BorderRadius.Medium
+            RadiusTopRight: =Self.RadiusTopLeft
+            Visible: =lclShowDatePicker
+            Width: =324
+            X: =0
+            Y: =72
+          Children:
+            - hConCalendarHead:
+                Control: GroupContainer@1.5.0
+                Variant: AutoLayout
+                Properties:
+                  AlignInContainer: =AlignInContainer.Stretch
+                  DropShadow: =DropShadow.None
+                  FillPortions: =0
+                  Height: =40
+                  LayoutAlignItems: =LayoutAlignItems.Center
+                  LayoutDirection: =LayoutDirection.Horizontal
+                  LayoutGap: =fxTextConfigs.Padding.Tiny
+                  LayoutJustifyContent: =LayoutJustifyContent.Start
+                  LayoutMinWidth: =0
+                Children:
+                  - imgCalendarPrev:
+                      Control: Image@2.2.3
+                      Properties:
+                        AlignInContainer: =AlignInContainer.SetByContainer
+                        FillPortions: =0
+                        Height: =32
+                        Image: ="data:image/svg+xml;utf8," & EncodeUrl("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='" & fxColorConfigs.HexColors.TextColor & "' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M14.5 5.5L8 12l6.5 6.5'/></svg>")
+                        OnSelect: |-
+                          =UpdateContext({ lclMonthStart: DateAdd(lclMonthStart, -1, TimeUnit.Months) })
+                        PaddingBottom: =6
+                        PaddingLeft: =6
+                        PaddingRight: =6
+                        PaddingTop: =6
+                        Tooltip: ="Previous month"
+                        Width: =32
+                  - lblCalendarMonth:
+                      Control: Label@2.5.1
+                      Properties:
+                        Align: =Align.Center
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Color: =fxColorConfigs.TextColor
+                        FillPortions: =1
+                        Font: =fxTextConfigs.Font
+                        FontWeight: =FontWeight.Semibold
+                        LayoutMinHeight: =0
+                        LayoutMinWidth: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        PaddingTop: =0
+                        Size: =fxTextConfigs.Size.Regular
+                        Text: =Text(lclMonthStart, "mmmm yyyy")
+                        VerticalAlign: =VerticalAlign.Middle
+                  - imgCalendarNext:
+                      Control: Image@2.2.3
+                      Properties:
+                        AlignInContainer: =AlignInContainer.SetByContainer
+                        FillPortions: =0
+                        Height: =32
+                        Image: ="data:image/svg+xml;utf8," & EncodeUrl("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='" & fxColorConfigs.HexColors.TextColor & "' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M9.5 5.5L16 12l-6.5 6.5'/></svg>")
+                        OnSelect: |-
+                          =UpdateContext({ lclMonthStart: DateAdd(lclMonthStart, 1, TimeUnit.Months) })
+                        PaddingBottom: =6
+                        PaddingLeft: =6
+                        PaddingRight: =6
+                        PaddingTop: =6
+                        Tooltip: ="Next month"
+                        Width: =32
+            - hConCalendarWeekdays:
+                Control: GroupContainer@1.5.0
+                Variant: AutoLayout
+                Properties:
+                  AlignInContainer: =AlignInContainer.Stretch
+                  DropShadow: =DropShadow.None
+                  FillPortions: =0
+                  Height: =24
+                  LayoutAlignItems: =LayoutAlignItems.Center
+                  LayoutDirection: =LayoutDirection.Horizontal
+                  LayoutGap: =0
+                  LayoutJustifyContent: =LayoutJustifyContent.Start
+                  LayoutMinWidth: =0
+                Children:
+                  - lblWeekday1:
+                      Control: Label@2.5.1
+                      Properties:
+                        Align: =Align.Center
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Color: =fxColorConfigs.Primary3
+                        FillPortions: =1
+                        Font: =fxTextConfigs.Font
+                        FontWeight: =FontWeight.Semibold
+                        LayoutMinHeight: =0
+                        LayoutMinWidth: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        PaddingTop: =0
+                        Size: =fxTextConfigs.Size.Tiny
+                        Text: ="Mo"
+                        VerticalAlign: =VerticalAlign.Middle
+                  - lblWeekday2:
+                      Control: Label@2.5.1
+                      Properties:
+                        Align: =Align.Center
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Color: =fxColorConfigs.Primary3
+                        FillPortions: =1
+                        Font: =fxTextConfigs.Font
+                        FontWeight: =FontWeight.Semibold
+                        LayoutMinHeight: =0
+                        LayoutMinWidth: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        PaddingTop: =0
+                        Size: =fxTextConfigs.Size.Tiny
+                        Text: ="Tu"
+                        VerticalAlign: =VerticalAlign.Middle
+                  - lblWeekday3:
+                      Control: Label@2.5.1
+                      Properties:
+                        Align: =Align.Center
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Color: =fxColorConfigs.Primary3
+                        FillPortions: =1
+                        Font: =fxTextConfigs.Font
+                        FontWeight: =FontWeight.Semibold
+                        LayoutMinHeight: =0
+                        LayoutMinWidth: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        PaddingTop: =0
+                        Size: =fxTextConfigs.Size.Tiny
+                        Text: ="We"
+                        VerticalAlign: =VerticalAlign.Middle
+                  - lblWeekday4:
+                      Control: Label@2.5.1
+                      Properties:
+                        Align: =Align.Center
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Color: =fxColorConfigs.Primary3
+                        FillPortions: =1
+                        Font: =fxTextConfigs.Font
+                        FontWeight: =FontWeight.Semibold
+                        LayoutMinHeight: =0
+                        LayoutMinWidth: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        PaddingTop: =0
+                        Size: =fxTextConfigs.Size.Tiny
+                        Text: ="Th"
+                        VerticalAlign: =VerticalAlign.Middle
+                  - lblWeekday5:
+                      Control: Label@2.5.1
+                      Properties:
+                        Align: =Align.Center
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Color: =fxColorConfigs.Primary3
+                        FillPortions: =1
+                        Font: =fxTextConfigs.Font
+                        FontWeight: =FontWeight.Semibold
+                        LayoutMinHeight: =0
+                        LayoutMinWidth: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        PaddingTop: =0
+                        Size: =fxTextConfigs.Size.Tiny
+                        Text: ="Fr"
+                        VerticalAlign: =VerticalAlign.Middle
+                  - lblWeekday6:
+                      Control: Label@2.5.1
+                      Properties:
+                        Align: =Align.Center
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Color: =fxColorConfigs.Primary3
+                        FillPortions: =1
+                        Font: =fxTextConfigs.Font
+                        FontWeight: =FontWeight.Semibold
+                        LayoutMinHeight: =0
+                        LayoutMinWidth: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        PaddingTop: =0
+                        Size: =fxTextConfigs.Size.Tiny
+                        Text: ="Sa"
+                        VerticalAlign: =VerticalAlign.Middle
+                  - lblWeekday7:
+                      Control: Label@2.5.1
+                      Properties:
+                        Align: =Align.Center
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Color: =fxColorConfigs.Primary3
+                        FillPortions: =1
+                        Font: =fxTextConfigs.Font
+                        FontWeight: =FontWeight.Semibold
+                        LayoutMinHeight: =0
+                        LayoutMinWidth: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        PaddingTop: =0
+                        Size: =fxTextConfigs.Size.Tiny
+                        Text: ="Su"
+                        VerticalAlign: =VerticalAlign.Middle
+            - galCalendarDays:
+                Control: Gallery@2.15.0
+                Variant: Vertical
+                Properties:
+                  AlignInContainer: =AlignInContainer.Stretch
+                  BorderThickness: =0
+                  FillPortions: =1
+                  Items: =ForAll(Sequence(42), DateAdd(lclMonthStart, Value - Weekday(lclMonthStart, StartOfWeek.Monday), TimeUnit.Days))
+                  LayoutMinHeight: =0
+                  LayoutMinWidth: =0
+                  LoadingSpinner: =LoadingSpinner.Data
+                  ShowScrollbar: =false
+                  TemplatePadding: =0
+                  TemplateSize: =38
+                  WrapCount: =7
+                Children:
+                  - btnCalendarDay:
+                      Control: Classic/Button@2.2.0
+                      Properties:
+                        BorderColor: =If(ThisItem.Value = Today(), fxColorConfigs.Primary1, Color.Transparent)
+                        BorderThickness: =fxTextConfigs.BorderThickness.Thin
+                        Color: =If(ThisItem.Value = lclSelectedDate, fxColorConfigs.SelectedColor, If(Month(ThisItem.Value) = Month(lclMonthStart), fxColorConfigs.TextColor, fxColorConfigs.DisabledColor))
+                        DisabledBorderColor: =fxColorConfigs.DisabledFill
+                        DisabledColor: =fxColorConfigs.DisabledColor
+                        DisabledFill: =fxColorConfigs.DisabledFill
+                        Fill: =If(ThisItem.Value = lclSelectedDate, fxColorConfigs.SelectedFill, Color.Transparent)
+                        FocusedBorderColor: =fxColorConfigs.Secondary1
+                        FocusedBorderThickness: =fxTextConfigs.BorderThickness.Regular
+                        Font: =fxTextConfigs.Font
+                        FontWeight: =FontWeight.Normal
+                        Height: =34
+                        HoverBorderColor: =Self.BorderColor
+                        HoverColor: =If(ThisItem.Value = lclSelectedDate, fxColorConfigs.SelectedColor, fxColorConfigs.TextColor)
+                        HoverFill: =If(ThisItem.Value = lclSelectedDate, fxColorConfigs.SelectedFill, fxColorConfigs.HoverFill)
+                        OnSelect: |-
+                          =UpdateContext({ lclSelectedDate: ThisItem.Value, lclShowDatePicker: false })
+                        PressedBorderColor: =Self.BorderColor
+                        PressedColor: =Self.Color
+                        PressedFill: =ColorFade(Self.Fill, -20%)
+                        RadiusBottomLeft: =Self.RadiusTopLeft
+                        RadiusBottomRight: =Self.RadiusTopLeft
+                        RadiusTopLeft: =17
+                        RadiusTopRight: =Self.RadiusTopLeft
+                        Size: =fxTextConfigs.Size.Small
+                        Text: =Text(Day(ThisItem.Value))
+                        Width: =34
+                        X: =(Parent.TemplateWidth - 34) / 2
+                        Y: =2</script></div><div class="try__code" data-try-panel="status-pill" hidden><pre class="code">- hConStatusPill:
+    Control: GroupContainer@1.5.0
+    Variant: AutoLayout
+    Properties:
+      DropShadow: =DropShadow.None
+      Fill: |-
+        =Switch(
+            ThisItem.Status,<span class="try__rest">
+… and 56 more lines</span></pre><div class="try__foot"><p>Paste it into Power Apps Studio.<br><a href="/ui-kit/status-pill/">Options and first-time setup</a></p><button type="button" class="dw-copy dw-copy--main" data-copy-from="yaml-status-pill"><span>Copy YAML</span><span>Copied</span></button></div><script type="text/plain" id="yaml-status-pill">- hConStatusPill:
+    Control: GroupContainer@1.5.0
+    Variant: AutoLayout
+    Properties:
+      DropShadow: =DropShadow.None
+      Fill: |-
+        =Switch(
+            ThisItem.Status,
+            "Draft", fxColorConfigs.StatusColors.StatusColor4,
+            "Submitted", fxColorConfigs.StatusColors.StatusColor1,
+            "In review", fxColorConfigs.StatusColors.StatusColor6,
+            "Waiting", fxColorConfigs.StatusColors.StatusColor3,
+            "Approved", fxColorConfigs.StatusColors.StatusColor5,
+            "Rejected", fxColorConfigs.StatusColors.StatusColor2,
+            "Cancelled", fxColorConfigs.StatusColors.StatusColor7,
+            fxColorConfigs.StatusColors.StatusColor1
+        )
+      Height: =26
+      LayoutAlignItems: =LayoutAlignItems.Center
+      LayoutDirection: =LayoutDirection.Horizontal
+      LayoutGap: =0
+      LayoutJustifyContent: =LayoutJustifyContent.Center
+      PaddingBottom: =0
+      PaddingLeft: =fxTextConfigs.Padding.Small
+      PaddingRight: =fxTextConfigs.Padding.Small
+      PaddingTop: =0
+      RadiusBottomLeft: =Self.RadiusTopLeft
+      RadiusBottomRight: =Self.RadiusTopLeft
+      RadiusTopLeft: =13
+      RadiusTopRight: =Self.RadiusTopLeft
+      Width: =110
+      X: =0
+      Y: =0
+    Children:
+      - lblStatusPill:
+          Control: Label@2.5.1
+          Properties:
+            Align: =Align.Center
+            AlignInContainer: =AlignInContainer.Stretch
+            Color: |-
+              =Switch(
+                  ThisItem.Status,
+                  "Draft", fxColorConfigs.StatusFontColors.StatusFontColor4,
+                  "Submitted", fxColorConfigs.StatusFontColors.StatusFontColor1,
+                  "In review", fxColorConfigs.StatusFontColors.StatusFontColor6,
+                  "Waiting", fxColorConfigs.StatusFontColors.StatusFontColor3,
+                  "Approved", fxColorConfigs.StatusFontColors.StatusFontColor5,
+                  "Rejected", fxColorConfigs.StatusFontColors.StatusFontColor2,
+                  "Cancelled", fxColorConfigs.StatusFontColors.StatusFontColor7,
+                  fxColorConfigs.StatusFontColors.StatusFontColor1
+              )
+            FillPortions: =1
+            Font: =fxTextConfigs.Font
+            FontWeight: =FontWeight.Semibold
+            LayoutMinHeight: =0
+            LayoutMinWidth: =0
+            PaddingBottom: =0
+            PaddingLeft: =0
+            PaddingRight: =0
+            PaddingTop: =0
+            Size: =fxTextConfigs.Size.Tiny
+            Text: =ThisItem.Status
+            VerticalAlign: =VerticalAlign.Middle
+            Wrap: =false</script></div><div class="try__code" data-try-panel="confirm-dialog" hidden><pre class="code">- nConConfirmOverlay:
+    Control: GroupContainer@1.5.0
+    Variant: ManualLayout
+    Properties:
+      DropShadow: =DropShadow.None
+      Fill: =RGBA(20, 28, 38, 0.45)
+      Height: =App.Height
+      Visible: =lclShowConfirm<span class="try__rest">
+… and 140 more lines</span></pre><div class="try__foot"><p>Paste it into Power Apps Studio.<br><a href="/ui-kit/confirm-dialog/">Options and first-time setup</a></p><button type="button" class="dw-copy dw-copy--main" data-copy-from="yaml-confirm-dialog"><span>Copy YAML</span><span>Copied</span></button></div><script type="text/plain" id="yaml-confirm-dialog">- nConConfirmOverlay:
+    Control: GroupContainer@1.5.0
+    Variant: ManualLayout
+    Properties:
+      DropShadow: =DropShadow.None
+      Fill: =RGBA(20, 28, 38, 0.45)
+      Height: =App.Height
+      Visible: =lclShowConfirm
+      Width: =App.Width
+      X: =0
+      Y: =0
+    Children:
+      - vConConfirmDialog:
+          Control: GroupContainer@1.5.0
+          Variant: AutoLayout
+          Properties:
+            DropShadow: =DropShadow.Semilight
+            Fill: =fxColorConfigs.Fill
+            Height: =200
+            LayoutAlignItems: =LayoutAlignItems.Stretch
+            LayoutDirection: =LayoutDirection.Vertical
+            LayoutGap: =fxTextConfigs.Padding.Small
+            LayoutJustifyContent: =LayoutJustifyContent.Start
+            PaddingBottom: =fxTextConfigs.Padding.Large
+            PaddingLeft: =fxTextConfigs.Padding.Large
+            PaddingRight: =fxTextConfigs.Padding.Large
+            PaddingTop: =fxTextConfigs.Padding.Large
+            RadiusBottomLeft: =Self.RadiusTopLeft
+            RadiusBottomRight: =Self.RadiusTopLeft
+            RadiusTopLeft: =fxTextConfigs.BorderRadius.Medium
+            RadiusTopRight: =Self.RadiusTopLeft
+            Width: =380
+            X: =(Parent.Width - Self.Width) / 2
+            Y: =(Parent.Height - Self.Height) / 2
+          Children:
+            - lblConfirmTitle:
+                Control: Label@2.5.1
+                Properties:
+                  AlignInContainer: =AlignInContainer.Stretch
+                  Color: =fxColorConfigs.TextColor
+                  FillPortions: =0
+                  Font: =fxTextConfigs.Font
+                  FontWeight: =FontWeight.Semibold
+                  Height: =30
+                  LayoutMinWidth: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =fxTextConfigs.Size.Subtitle
+                  Text: ="Delete this request?"
+                  VerticalAlign: =VerticalAlign.Middle
+            - lblConfirmMessage:
+                Control: Label@2.5.1
+                Properties:
+                  AlignInContainer: =AlignInContainer.Stretch
+                  Color: =fxColorConfigs.Primary3
+                  FillPortions: =1
+                  Font: =fxTextConfigs.Font
+                  FontWeight: =FontWeight.Normal
+                  LayoutMinHeight: =0
+                  LayoutMinWidth: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =fxTextConfigs.Size.Small
+                  Text: ="The request and its attachments will be removed. This can’t be undone."
+                  VerticalAlign: =VerticalAlign.Top
+            - hConConfirmActions:
+                Control: GroupContainer@1.5.0
+                Variant: AutoLayout
+                Properties:
+                  AlignInContainer: =AlignInContainer.Stretch
+                  DropShadow: =DropShadow.None
+                  FillPortions: =0
+                  Height: =36
+                  LayoutAlignItems: =LayoutAlignItems.Center
+                  LayoutDirection: =LayoutDirection.Horizontal
+                  LayoutGap: =fxTextConfigs.Padding.Small
+                  LayoutJustifyContent: =LayoutJustifyContent.End
+                  LayoutMinWidth: =0
+                Children:
+                  - btnConfirmCancel:
+                      Control: Classic/Button@2.2.0
+                      Properties:
+                        AlignInContainer: =AlignInContainer.SetByContainer
+                        BorderColor: =fxColorConfigs.BorderColor
+                        BorderThickness: =fxTextConfigs.BorderThickness.Thin
+                        Color: =fxColorConfigs.TextColor
+                        DisabledBorderColor: =fxColorConfigs.DisabledFill
+                        DisabledColor: =fxColorConfigs.DisabledColor
+                        DisabledFill: =fxColorConfigs.DisabledFill
+                        Fill: =fxColorConfigs.Fill
+                        FillPortions: =0
+                        FocusedBorderColor: =fxColorConfigs.Secondary1
+                        FocusedBorderThickness: =fxTextConfigs.BorderThickness.Regular
+                        Font: =fxTextConfigs.Font
+                        FontWeight: =FontWeight.Semibold
+                        Height: =34
+                        HoverBorderColor: =Self.BorderColor
+                        HoverColor: =Self.Color
+                        HoverFill: =fxColorConfigs.HoverFill
+                        OnSelect: |-
+                          =UpdateContext({ lclShowConfirm: false })
+                        PressedBorderColor: =Self.BorderColor
+                        PressedColor: =Self.Color
+                        PressedFill: =ColorFade(Self.Fill, -20%)
+                        RadiusBottomLeft: =Self.RadiusTopLeft
+                        RadiusBottomRight: =Self.RadiusTopLeft
+                        RadiusTopLeft: =fxTextConfigs.BorderRadius.Medium
+                        RadiusTopRight: =Self.RadiusTopLeft
+                        Size: =fxTextConfigs.Size.Small
+                        Text: ="Cancel"
+                        Width: =100
+                  - btnConfirmOk:
+                      Control: Classic/Button@2.2.0
+                      Properties:
+                        AlignInContainer: =AlignInContainer.SetByContainer
+                        BorderColor: =Self.Fill
+                        BorderThickness: =0
+                        Color: =fxColorConfigs.SelectedColor
+                        DisabledBorderColor: =fxColorConfigs.DisabledFill
+                        DisabledColor: =fxColorConfigs.DisabledColor
+                        DisabledFill: =fxColorConfigs.DisabledFill
+                        Fill: =fxColorConfigs.ErrorColor
+                        FillPortions: =0
+                        FocusedBorderColor: =fxColorConfigs.Secondary1
+                        FocusedBorderThickness: =fxTextConfigs.BorderThickness.Regular
+                        Font: =fxTextConfigs.Font
+                        FontWeight: =FontWeight.Semibold
+                        Height: =34
+                        HoverBorderColor: =Self.BorderColor
+                        HoverColor: =Self.Color
+                        HoverFill: =ColorFade(fxColorConfigs.ErrorColor, -15%)
+                        OnSelect: |-
+                          =// do the action, e.g. Remove(colRequests, gblSelectedItem);
+                          UpdateContext({ lclShowConfirm: false })
+                        PressedBorderColor: =Self.BorderColor
+                        PressedColor: =Self.Color
+                        PressedFill: =ColorFade(Self.Fill, -20%)
+                        RadiusBottomLeft: =Self.RadiusTopLeft
+                        RadiusBottomRight: =Self.RadiusTopLeft
+                        RadiusTopLeft: =fxTextConfigs.BorderRadius.Medium
+                        RadiusTopRight: =Self.RadiusTopLeft
+                        Size: =fxTextConfigs.Size.Small
+                        Text: ="Delete"
+                        Width: =110</script></div></div></div></section><section class="section" aria-labelledby="tools-title"><div class="container stack"><div class="section-top"><h2 id="tools-title">Find the tool for the job</h2><div class="dw-filter" role="group" aria-label="Filter by product" data-filter-for="tool-list"><button type="button" data-product aria-pressed="true">All</button><button type="button" data-product="power-apps" aria-pressed="false">Power Apps</button><button type="button" data-product="power-automate" aria-pressed="false">Power Automate</button><button type="button" data-product="dataverse-sharepoint" aria-pressed="false">Dataverse and SharePoint</button></div><script type="module">document.querySelectorAll(`[data-filter-for]`).forEach(e=>{let t=document.querySelectorAll(`#${e.dataset.filterFor} li[data-cats]`),n=e.querySelectorAll(`button`);e.addEventListener(`click`,e=>{let r=e.target.closest(`button`);if(!r)return;let i=r.dataset.product;n.forEach(e=>e.setAttribute(`aria-pressed`,String(e===r))),t.forEach(e=>e.hidden=i!==``&&!e.dataset.cats.split(` `).includes(i))})});</script></div><div id="tool-list"><ul class="dw-tasks"><li data-cats="power-apps"><a class="dw-task" href="/formula-reference/"><img src="/products/power-apps.svg" alt="Power Apps" width="28" height="28"><span><b>Look up a Power Apps formula</b><small>Power Apps Formula Reference</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="power-apps dataverse-sharepoint"><a class="dw-task" href="/regex-tester/"><img src="/products/power-apps.svg" alt="Power Apps" width="28" height="28"><span><b>Check an email address or phone number</b><small>Regex Tester for Power Fx</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="power-apps"><a class="dw-task" href="/ui-kit/"><img src="/products/power-apps.svg" alt="Power Apps" width="28" height="28"><span><b>Copy a ready-made component or screen</b><small>Components</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="power-apps developer-utilities"><a class="dw-task" href="/naming-checker/"><img src="/products/power-apps.svg" alt="Power Apps" width="28" height="28"><span><b>Clean up control and variable names</b><small>Naming Checker</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="power-apps"><a class="dw-task" href="/svg-to-power-apps/"><img src="/products/power-apps.svg" alt="Power Apps" width="28" height="28"><span><b>Use an SVG icon in an app</b><small>SVG to Power Apps</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="power-automate"><a class="dw-task" href="/expression-reference/"><img src="/products/power-automate.svg" alt="Power Automate" width="28" height="28"><span><b>Look up a flow expression</b><small>Power Automate Expression Reference</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="power-automate"><a class="dw-task" href="/desktop-flow-reference/"><img src="/products/power-automate.svg" alt="Power Automate" width="28" height="28"><span><b>Look up a desktop flow formula</b><small>Power Automate Desktop Formula Reference</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="power-automate dataverse-sharepoint"><a class="dw-task" href="/trigger-condition-builder/"><img src="/products/power-automate.svg" alt="Power Automate" width="28" height="28"><span><b>Start a flow only when it should run</b><small>Trigger Condition Builder</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="power-automate developer-utilities"><a class="dw-task" href="/json-schema-helper/"><img src="/products/power-automate.svg" alt="Power Automate" width="28" height="28"><span><b>Parse JSON without failed runs</b><small>JSON Schema Helper</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="power-automate"><a class="dw-task" href="/html-table-styler/"><img src="/products/power-automate.svg" alt="Power Automate" width="28" height="28"><span><b>Make an email table look good</b><small>HTML Table Styler</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="power-automate"><a class="dw-task" href="/adaptive-card-builder/"><img src="/products/power-automate.svg" alt="Power Automate" width="28" height="28"><span><b>Post an approval card to Teams</b><small>Adaptive Card Builder</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="dataverse-sharepoint power-automate"><a class="dw-task" href="/odata-filter-builder/"><img src="/products/dataverse.svg" alt="Dataverse/SharePoint" width="28" height="28"><span><b>Filter a SharePoint list or Dataverse table</b><small>OData Filter Builder</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="dataverse-sharepoint"><a class="dw-task" href="/list-copier/"><img src="/products/dataverse.svg" alt="Dataverse/SharePoint" width="28" height="28"><span><b>Copy a SharePoint list to another site</b><small>List Copier</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="developer-utilities power-automate power-apps"><a class="dw-task" href="/expression-beautifier/"><img src="/products/power-automate.svg" alt="Power Automate" width="28" height="28"><span><b>Make a long expression readable</b><small>Expression Beautifier</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li><li data-cats="developer-utilities power-automate power-apps"><a class="dw-task" href="/json-expression-picker/"><img src="/products/power-automate.svg" alt="Power Automate" width="28" height="28"><span><b>Get one value out of JSON</b><small>Expression Picker</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li></ul></div><p class="small">Every tool runs in your browser. Nothing you type leaves your device.</p></div></section><section class="section section--band" aria-labelledby="parts-title"><div class="container parts"><div class="stack"><h2 id="parts-title">50 app parts that already match</h2><p class="big">From a single button to a finished approval screen. They share one theme, so change your colors once and every part follows.</p><ul class="groups"><li><a href="/ui-kit/?group=Navigation"><span>Navigation</span><span class="groups__n">8</span></a></li><li><a href="/ui-kit/?group=Inputs"><span>Inputs</span><span class="groups__n">11</span></a></li><li><a href="/ui-kit/?group=Feedback"><span>Feedback</span><span class="groups__n">8</span></a></li><li><a href="/ui-kit/?group=Data%20display"><span>Data display</span><span class="groups__n">13</span></a></li><li><a href="/ui-kit/?group=Layouts"><span>Layouts</span><span class="groups__n">5</span></a></li><li><a href="/ui-kit/?group=Screens"><span>Screens</span><span class="groups__n">5</span></a></li></ul><p><a class="btn" href="/ui-kit/">Browse all components</a></p></div><a class="screen" href="/ui-kit/screen-requests/" aria-label="Requests overview: a finished screen built from the components" style="--k-font:'Segoe UI', 'Segoe UI Web (West European)', system-ui, -apple-system, sans-serif;--k-Primary1:#1D4ED8;--k-Primary2:#EEF3FD;--k-Primary3:#56627A;--k-Secondary1:#0A1931;--k-Secondary2:#EEF3FB;--k-Secondary3:#F5F8FD;--k-Accent1:#E3EBFB;--k-Accent2:#F97316;--k-Accent3:#0C8A7F;--k-TextColor:#15213A;--k-Fill:#FFFFFF;--k-BackgroundFill:#EEF3FB;--k-BorderColor:#C3CEE0;--k-HoverFill:#E3EBFB;--k-HoverBorderColor:#9BB4EE;--k-PressedFill:#C9D8F8;--k-PressedBorderColor:#5B7FE0;--k-DisabledColor:#66738A;--k-DisabledFill:#F0F3F8;--k-SelectedColor:#FFFFFF;--k-SelectedFill:#1D4ED8;--k-ErrorColor:#B42318;--k-WarningColor:#C2410C;--k-SuccessColor:#166534;--k-s1:#E3EBFB;--k-sf1:#1E40AF;--k-s2:#FBE0DC;--k-sf2:#A32015;--k-s3:#FDE6CC;--k-sf3:#8A3B08;--k-s4:#ECEFF5;--k-sf4:#46536B;--k-s5:#DCF1E3;--k-sf5:#17633A;--k-s6:#D8EFEC;--k-sf6:#0B6A62;--k-s7:#F3DFEA;--k-sf7:#8C3465;--k-hex-ImageFill:#56627A;--k-hex-IconFill:#56627A;--k-hex-TextColor:#15213A;--k-hex-RequiredIconColor:#B42318;--k-hex-Primary1:#1D4ED8;--k-hex-Primary2:#EEF3FD;--k-hex-Primary3:#56627A;--k-hex-Secondary1:#0A1931;--k-hex-Secondary2:#EEF3FB;--k-hex-Secondary3:#F5F8FD;--k-hex-Accent1:#E3EBFB;--k-hex-Accent2:#F97316;--k-hex-Accent3:#0C8A7F;--k-hex-Red:#B42318;--k-hex-SuccessColor:#166534;--k-hex-WarningColor:#C2410C;--k-hex-ErrorColor:#B42318;--k-hex-White:#FFFFFF;--k-hex-GrayMedium:#66738A;--k-hex-GrayMediumLight:#C3CEE0;--k-hex-GrayDark:#0A1931;--k-hex-Black:#000000"><span class="fit" data-kfit data-kpad="0" style="width:1000px;height:640px" aria-hidden="true"><div style="box-sizing:border-box;position:relative;flex-shrink:0;width:calc(100%);height:calc(100%);background:var(--k-BackgroundFill);display:flex;flex-direction:column;gap:0;align-items:stretch;justify-content:flex-start;flex-wrap:nowrap;overflow:hidden" data-k="vConRequestsScreen"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;height:64px;align-self:stretch;background:var(--k-Primary1);display:flex;flex-direction:row;gap:8px;align-items:center;justify-content:flex-start;flex-wrap:nowrap;padding:0px 16px 0px 16px;overflow:hidden" data-k="hConHeader"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;flex-direction:column;gap:0;align-items:stretch;justify-content:center;flex-wrap:nowrap;overflow:hidden" data-k="vConHeaderTitles"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;height:28px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:20pt;font-weight:600;color:var(--k-SelectedColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblHeaderTitle"><span style="overflow:hidden;text-overflow:ellipsis">Purchase requests</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;height:20px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-Primary2);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblHeaderSubtitle"><span style="overflow:hidden;text-overflow:ellipsis">Everything you’ve requested, newest first</span></div></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:36px;height:36px;background:rgba(255, 255, 255, 0.2);border-radius:18px;display:flex;flex-direction:row;gap:0;align-items:center;justify-content:center;flex-wrap:nowrap;overflow:hidden" data-k="hConHeaderAvatar"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-SelectedColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblHeaderInitials"><span>JM</span></div></div></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-height:0;align-self:stretch;display:flex;flex-direction:column;gap:16px;align-items:stretch;justify-content:flex-start;flex-wrap:nowrap;padding:24px 24px 24px 24px;overflow:hidden" data-k="vConRequestsBody"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;height:42px;align-self:stretch;display:flex;flex-direction:row;gap:16px;align-items:center;justify-content:flex-start;flex-wrap:nowrap;overflow:hidden" data-k="hConRequestsToolbar"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:300px;height:40px;background:var(--k-Fill);border:1px solid var(--k-BorderColor);border-radius:8px;display:flex;flex-direction:row;gap:4px;align-items:center;justify-content:flex-start;flex-wrap:nowrap;padding:0px 8px 0px 8px;overflow:hidden" data-k="hConSearch"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:20px;height:20px;display:flex;overflow:hidden" data-k="imgSearchIcon"><svg width='100%' height='100%' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' style='stroke:var(--k-hex-Primary3)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='6.5'/><path d='M16 16l4.5 4.5'/></svg></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;background:transparent;display:flex;align-items:center;font-family:var(--k-font);font-size:12pt;color:var(--k-DisabledColor);padding:0px 4px 0px 4px;overflow:hidden;white-space:nowrap" data-k="txtSearch">Search requests</div></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;height:40px;display:flex;flex-direction:row;flex-wrap:nowrap;align-content:flex-start;gap:4px;padding:4px;overflow:hidden" data-k="galFilterChips"><div style="position:relative;flex:0 0 auto;width:104px;height:100%"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:var(--k-SelectedFill);border:1px solid var(--k-SelectedFill);border-radius:16px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-SelectedColor);padding:0px 8px 0px 8px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnChip">Waiting</div></div><div style="position:relative;flex:0 0 auto;width:104px;height:100%"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:var(--k-Fill);border:1px solid var(--k-BorderColor);border-radius:16px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-TextColor);padding:0px 8px 0px 8px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnChip">In review</div></div><div style="position:relative;flex:0 0 auto;width:104px;height:100%"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:var(--k-Fill);border:1px solid var(--k-BorderColor);border-radius:16px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-TextColor);padding:0px 8px 0px 8px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnChip">Approved</div></div><div style="position:relative;flex:0 0 auto;width:104px;height:100%"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:var(--k-Fill);border:1px solid var(--k-BorderColor);border-radius:16px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-TextColor);padding:0px 8px 0px 8px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnChip">Rejected</div></div></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:160px;height:40px;overflow:hidden" data-k="nConAction"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:var(--k-Primary1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-SelectedColor);padding:0px 8px 0px 30px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnAction">New request</div><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:14px;top:10px;width:20px;height:20px;display:flex;overflow:hidden" data-k="imgActionIcon"><svg width='100%' height='100%' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' style='stroke:var(--k-hex-White)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 5v14M5 12h14'/></svg></div></div></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-height:0;align-self:stretch;background:var(--k-Fill);border:1px solid var(--k-BorderColor);border-radius:8px;display:flex;flex-direction:column;gap:0;align-items:stretch;justify-content:flex-start;flex-wrap:nowrap;overflow:hidden" data-k="vConTable"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;height:40px;align-self:stretch;background:var(--k-Secondary3);display:flex;flex-direction:row;gap:16px;align-items:center;justify-content:flex-start;flex-wrap:nowrap;padding:0px 16px 0px 16px;overflow:hidden" data-k="hConTableHead"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:90px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-Primary3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblHeadID"><span style="overflow:hidden;text-overflow:ellipsis">ID</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-Primary3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblHeadTitle"><span style="overflow:hidden;text-overflow:ellipsis">Title</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:130px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-Primary3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblHeadOwner"><span style="overflow:hidden;text-overflow:ellipsis">Owner</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:90px;align-self:stretch;display:flex;align-items:center;justify-content:flex-end;text-align:right;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-Primary3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblHeadAmount"><span style="overflow:hidden;text-overflow:ellipsis">Amount</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:110px;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-Primary3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblHeadStatus"><span>Status</span></div></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-height:0;align-self:stretch;display:flex;flex-direction:column;flex-wrap:nowrap;align-content:flex-start;gap:0;padding:0;overflow:hidden" data-k="galTableRows"><div style="position:relative;flex:0 0 auto;height:44px;width:100%"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:var(--k-Fill);display:flex;flex-direction:row;gap:16px;align-items:center;justify-content:flex-start;flex-wrap:nowrap;padding:0px 16px 0px 16px;overflow:hidden" data-k="hConTableRow"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:90px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-Primary1);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellID"><span style="overflow:hidden;text-overflow:ellipsis">REQ-1042</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellTitle"><span style="overflow:hidden;text-overflow:ellipsis">New laptop for onboarding</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:130px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellOwner"><span style="overflow:hidden;text-overflow:ellipsis">Anna Weber</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:90px;align-self:stretch;display:flex;align-items:center;justify-content:flex-end;text-align:right;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellAmount"><span style="overflow:hidden;text-overflow:ellipsis">1,240.00</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:110px;height:26px;background:var(--k-s3);border-radius:13px;display:flex;flex-direction:row;gap:0;align-items:center;justify-content:center;flex-wrap:nowrap;padding:0px 8px 0px 8px;overflow:hidden" data-k="hConCellStatus"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-sf3);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellStatus"><span style="overflow:hidden;text-overflow:ellipsis">Waiting</span></div></div></div><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:transparent;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:14pt;font-weight:600;color:transparent;padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnTableRowOverlay"></div></div><div style="position:relative;flex:0 0 auto;height:44px;width:100%"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:var(--k-Secondary3);display:flex;flex-direction:row;gap:16px;align-items:center;justify-content:flex-start;flex-wrap:nowrap;padding:0px 16px 0px 16px;overflow:hidden" data-k="hConTableRow"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:90px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-Primary1);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellID"><span style="overflow:hidden;text-overflow:ellipsis">REQ-1041</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellTitle"><span style="overflow:hidden;text-overflow:ellipsis">Conference tickets</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:130px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellOwner"><span style="overflow:hidden;text-overflow:ellipsis">Ravi Kumar</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:90px;align-self:stretch;display:flex;align-items:center;justify-content:flex-end;text-align:right;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellAmount"><span style="overflow:hidden;text-overflow:ellipsis">890.00</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:110px;height:26px;background:var(--k-s5);border-radius:13px;display:flex;flex-direction:row;gap:0;align-items:center;justify-content:center;flex-wrap:nowrap;padding:0px 8px 0px 8px;overflow:hidden" data-k="hConCellStatus"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-sf5);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellStatus"><span style="overflow:hidden;text-overflow:ellipsis">Approved</span></div></div></div><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:transparent;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:14pt;font-weight:600;color:transparent;padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnTableRowOverlay"></div></div><div style="position:relative;flex:0 0 auto;height:44px;width:100%"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:var(--k-Fill);display:flex;flex-direction:row;gap:16px;align-items:center;justify-content:flex-start;flex-wrap:nowrap;padding:0px 16px 0px 16px;overflow:hidden" data-k="hConTableRow"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:90px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-Primary1);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellID"><span style="overflow:hidden;text-overflow:ellipsis">REQ-1039</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellTitle"><span style="overflow:hidden;text-overflow:ellipsis">Office chairs (4)</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:130px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellOwner"><span style="overflow:hidden;text-overflow:ellipsis">Lea Martin</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:90px;align-self:stretch;display:flex;align-items:center;justify-content:flex-end;text-align:right;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellAmount"><span style="overflow:hidden;text-overflow:ellipsis">1,960.00</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:110px;height:26px;background:var(--k-s6);border-radius:13px;display:flex;flex-direction:row;gap:0;align-items:center;justify-content:center;flex-wrap:nowrap;padding:0px 8px 0px 8px;overflow:hidden" data-k="hConCellStatus"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-sf6);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellStatus"><span style="overflow:hidden;text-overflow:ellipsis">In review</span></div></div></div><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:transparent;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:14pt;font-weight:600;color:transparent;padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnTableRowOverlay"></div></div><div style="position:relative;flex:0 0 auto;height:44px;width:100%"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:var(--k-Secondary3);display:flex;flex-direction:row;gap:16px;align-items:center;justify-content:flex-start;flex-wrap:nowrap;padding:0px 16px 0px 16px;overflow:hidden" data-k="hConTableRow"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:90px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-Primary1);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellID"><span style="overflow:hidden;text-overflow:ellipsis">REQ-1036</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellTitle"><span style="overflow:hidden;text-overflow:ellipsis">Software licence renewal</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:130px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellOwner"><span style="overflow:hidden;text-overflow:ellipsis">Tom Fischer</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:90px;align-self:stretch;display:flex;align-items:center;justify-content:flex-end;text-align:right;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellAmount"><span style="overflow:hidden;text-overflow:ellipsis">4,300.00</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:110px;height:26px;background:var(--k-s2);border-radius:13px;display:flex;flex-direction:row;gap:0;align-items:center;justify-content:center;flex-wrap:nowrap;padding:0px 8px 0px 8px;overflow:hidden" data-k="hConCellStatus"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-sf2);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellStatus"><span style="overflow:hidden;text-overflow:ellipsis">Rejected</span></div></div></div><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:transparent;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:14pt;font-weight:600;color:transparent;padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnTableRowOverlay"></div></div><div style="position:relative;flex:0 0 auto;height:44px;width:100%"><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:var(--k-Fill);display:flex;flex-direction:row;gap:16px;align-items:center;justify-content:flex-start;flex-wrap:nowrap;padding:0px 16px 0px 16px;overflow:hidden" data-k="hConTableRow"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:90px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-Primary1);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellID"><span style="overflow:hidden;text-overflow:ellipsis">REQ-1035</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellTitle"><span style="overflow:hidden;text-overflow:ellipsis">Team offsite catering</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:130px;align-self:stretch;display:flex;align-items:center;justify-content:flex-start;text-align:left;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellOwner"><span style="overflow:hidden;text-overflow:ellipsis">Mia Schulz</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:90px;align-self:stretch;display:flex;align-items:center;justify-content:flex-end;text-align:right;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-TextColor);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellAmount"><span style="overflow:hidden;text-overflow:ellipsis">620.00</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:110px;height:26px;background:var(--k-s4);border-radius:13px;display:flex;flex-direction:row;gap:0;align-items:center;justify-content:center;flex-wrap:nowrap;padding:0px 8px 0px 8px;overflow:hidden" data-k="hConCellStatus"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:1 1 0;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:10pt;font-weight:600;color:var(--k-sf4);padding:0px 0px 0px 0px;line-height:1.2;overflow:hidden;white-space:nowrap" data-k="lblCellStatus"><span style="overflow:hidden;text-overflow:ellipsis">Draft</span></div></div></div><div style="box-sizing:border-box;position:absolute;flex-shrink:0;left:0;top:0;width:100%;height:100%;background:transparent;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:14pt;font-weight:600;color:transparent;padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnTableRowOverlay"></div></div></div></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;height:40px;width:400px;align-self:center;display:flex;flex-direction:row;gap:8px;align-items:center;justify-content:center;flex-wrap:nowrap;overflow:hidden" data-k="hConPagination"><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:100px;height:34px;background:transparent;border:1px solid var(--k-BorderColor);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-Primary1);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnPagePrevious">Previous</div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:140px;align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--k-font);font-size:12pt;font-weight:400;color:var(--k-Primary3);padding:5px 5px 5px 5px;line-height:1.2;overflow:hidden;white-space:normal" data-k="lblPageCount"><span>Page 2 of 8</span></div><div style="box-sizing:border-box;position:relative;flex-shrink:0;flex:0 0 auto;width:100px;height:34px;background:transparent;border:1px solid var(--k-BorderColor);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--k-font);font-size:12pt;font-weight:600;color:var(--k-Primary1);padding:5px 5px 5px 5px;white-space:nowrap;overflow:hidden;cursor:pointer" data-k="btnPageNext">Next</div></div></div></div></span></a></div></section><section class="section" aria-labelledby="formulas-title"><div class="container stack"><div><h2 id="formulas-title">481 formulas, each with an example</h2><p class="big">Plain-English explanations for <a href="/formula-reference/">Power Apps</a>, <a href="/expression-reference/">Power Automate</a> and <a href="/desktop-flow-reference/">desktop flows</a>.</p></div><div class="formulas"><article class="formula"><div class="formula__top"><h3><a href="/formula-reference/patch/">Patch</a></h3><button type="button" class="dw-copy" data-copy="Patch(
+    Tasks,
+    Defaults(Tasks),
+    {
+        Title: txtTitle.Text,
+        Status: &quot;New&quot;
+    }
+)" aria-label="Copy the Patch example"><span>Copy</span><span>Copied</span></button></div><p>Creates or updates a record in a data source, or merges records.</p><pre class="code code--box">Patch(
+    Tasks,
+    Defaults(Tasks),
+    {
+        Title: txtTitle.Text,
+        Status: &quot;New&quot;
+    }
+)</pre></article><article class="formula"><div class="formula__top"><h3><a href="/formula-reference/forall/">ForAll</a></h3><button type="button" class="dw-copy" data-copy="ForAll(
+    colCart,
+    Patch(
+        OrderLines,
+        Defaults(OrderLines),
+        {
+            Product: ThisRecord.Product,
+            Qty: ThisRecord.Qty
+        }
+    )
+)" aria-label="Copy the ForAll example"><span>Copy</span><span>Copied</span></button></div><p>Runs a formula for every record in a table and returns a table of the results.</p><pre class="code code--box">ForAll(
+    colCart,
+    Patch(
+        OrderLines,
+        Defaults(OrderLines),
+        {
+            Product: ThisRecord.Product,
+            Qty: ThisRecord.Qty
+        }
+    )
+)</pre></article><article class="formula"><div class="formula__top"><h3><a href="/formula-reference/filter/">Filter</a></h3><button type="button" class="dw-copy" data-copy="Filter(
+    Tasks,
+    AssignedTo.Email = User().Email,
+    Status <> &quot;Done&quot;
+)" aria-label="Copy the Filter example"><span>Copy</span><span>Copied</span></button></div><p>Returns the records of a table that meet every condition you give.</p><pre class="code code--box">Filter(
+    Tasks,
+    AssignedTo.Email = User().Email,
+    Status &lt;&gt; &quot;Done&quot;
+)</pre></article><article class="formula"><div class="formula__top"><h3><a href="/formula-reference/lookup/">LookUp</a></h3><button type="button" class="dw-copy" data-copy="LookUp(Employees, Email = User().Email)" aria-label="Copy the LookUp example"><span>Copy</span><span>Copied</span></button></div><p>Returns the first record that matches a condition, or one value from it.</p><pre class="code code--box">LookUp(Employees, Email = User().Email)</pre></article></div></div></section><section class="blog-strip" aria-labelledby="blog-title"><div class="container blog-strip__in"><div><h2 id="blog-title">From the blog</h2><a class="more" href="/blog/">See all articles</a></div><article class="post-link"><h3><a href="/blog/2026/11/prompt-habits-any-ai-chat/">5 prompt habits that work in any AI chat</a></h3><p>Simple habits that get better answers from ChatGPT, Claude, Gemini or Copilot, with a reusable prompt template for data and app work.</p><time datetime="2026-11-24T00:00:00.000Z">24 Nov 2026</time></article><article class="post-link"><h3><a href="/blog/2026/11/welcome/">Welcome to the Data Wise Makers blog</a></h3><p>What we will write about here, from AI tools to Power BI, and a quick example of how we structure DAX measures.</p><time datetime="2026-11-17T00:00:00.000Z">17 Nov 2026</time></article></div></section></main><footer class="dw-footer" id="about"><div class="dw-footer__in"><div class="dw-footer__about"><h2>Built by makers, for makers</h2><p>We’re a team of developers who build with AI, Power BI, Microsoft Fabric and the Power Platform. Everything here is something we built and use in real projects, shared so you can skip the boring parts.</p></div><nav class="dw-footer__links" aria-label="Footer"><a href="/ui-kit/">Components</a><a href="/tools/">Tools</a><a href="/formula-reference/">Formulas</a><a href="/blog/">Blog</a><a href="/feed.xml">RSS</a></nav><p class="dw-footer__legal">© 2026 Data Wise Makers. The tools run in your browser: nothing you type into them leaves your device. Not affiliated with Microsoft. Product names are trademarks of Microsoft Corporation, and the product icons are Microsoft’s official Power Platform icons, shown only to say which product a tool works with.</p></div></footer><dialog class="sitesearch" id="site-search" aria-label="Search the site"><div class="sitesearch__bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg><input id="search-q" type="search" placeholder="Search components, formulas and tools" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="search-results" aria-autocomplete="list" aria-label="Search"><button type="button" class="sitesearch__close" data-search-close>Close</button></div><ul id="search-results" class="sitesearch__results" role="listbox" aria-label="Results"></ul><p class="sitesearch__count" aria-live="polite"></p></dialog><div id="sr-status" class="dw-sr" aria-live="polite"></div><script type="module" src="/_astro/Shell.astro_astro_type_script_index_0_lang.BAXSlLKl.js"></script></body></html><script type="module">document.querySelectorAll(`.post-content pre`).forEach(e=>{let t=document.createElement(`div`);t.className=`code-wrap`,e.replaceWith(t);let n=document.createElement(`button`);n.type=`button`,n.className=`dw-copy`,n.dataset.copy=e.innerText;for(let e of[`Copy`,`Copied`]){let t=document.createElement(`span`);t.textContent=e,n.append(t)}t.append(n,e)});</script><script type="module" src="/_astro/index.astro_astro_type_script_index_0_lang.BsreMV9H.js"></script>

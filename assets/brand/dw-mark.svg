@@ -1,0 +1,10 @@
+<!-- Data Wise Makers logo mark: "Linked DW" (Ocean coral palette) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#0a1931"/>
+  <!-- D: coral orange outline -->
+  <path d="M12 14v36" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+  <path d="M12 14h8a18 18 0 0 1 17 12" fill="none" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+  <path d="M12 50h8a18 18 0 0 0 9-2.5" fill="none" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+  <!-- W: light ocean blue, drawn through the D so the letters link -->
+  <polyline points="26,24 32,48 40,30 47,48 54,16" fill="none" stroke="#60a5fa" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

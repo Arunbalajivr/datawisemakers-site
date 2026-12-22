@@ -1,0 +1,14 @@
+<!-- Data Wise Makers stacked logo for social profiles and slides -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 170" width="200" height="170">
+  <g transform="translate(60 6) scale(1.25)">
+  <rect width="64" height="64" rx="14" fill="#0a1931"/>
+  <!-- D: coral orange outline -->
+  <path d="M12 14v36" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+  <path d="M12 14h8a18 18 0 0 1 17 12" fill="none" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+  <path d="M12 50h8a18 18 0 0 0 9-2.5" fill="none" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+  <!-- W: light ocean blue, drawn through the D so the letters link -->
+  <polyline points="26,24 32,48 40,30 47,48 54,16" fill="none" stroke="#60a5fa" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="100" y="125" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.7" fill="#0a1931">data<tspan fill="#1d4ed8">wise</tspan></text>
+  <text x="102" y="150" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="5.5" fill="#56627a">MAKERS</text>
+</svg>

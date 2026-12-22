@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>5 prompt habits that work in any AI chat | Data Wise Makers</title><meta name="description" content="Simple habits that get better answers from ChatGPT, Claude, Gemini or Copilot, with a reusable prompt template for data and app work."><link rel="canonical" href="https://datawisemakers.com/blog/2026/11/prompt-habits-any-ai-chat/"><!-- Link previews (LinkedIn, X, Teams...) --><meta property="og:type" content="article"><meta property="og:site_name" content="Data Wise Makers"><meta property="og:title" content="5 prompt habits that work in any AI chat"><meta property="og:description" content="Simple habits that get better answers from ChatGPT, Claude, Gemini or Copilot, with a reusable prompt template for data and app work."><meta property="og:url" content="https://datawisemakers.com/blog/2026/11/prompt-habits-any-ai-chat/"><meta property="og:image" content="https://datawisemakers.com/og/home.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="5 prompt habits that work in any AI chat"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datawisemakers.com/og/home.png"><meta property="article:published_time" content="2026-11-24T00:00:00.000Z"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"5 prompt habits that work in any AI chat","description":"Simple habits that get better answers from ChatGPT, Claude, Gemini or Copilot, with a reusable prompt template for data and app work.","datePublished":"2026-11-24T00:00:00.000Z","author":{"@type":"Organization","name":"Data Wise Makers","url":"https://datawisemakers.com/"},"url":"https://datawisemakers.com/blog/2026/11/prompt-habits-any-ai-chat/"}</script><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Data Wise Makers blog" href="/feed.xml"><link rel="sitemap" href="/sitemap-index.xml"><meta name="theme-color" content="#0a1931"><!-- Font: Inter from Google Fonts (free) --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><script>
+      // Light or dark: follows the visitor's system until they use the switch in the header. Runs before first paint.
+      (() => {
+        const system = matchMedia("(prefers-color-scheme: dark)");
+        const apply = () => {
+          let saved = null;
+          try { saved = localStorage.getItem("theme"); } catch {}
+          const dark = saved ? saved === "dark" : system.matches;
+          document.documentElement.dataset.theme = dark ? "dark" : "light";
+        };
+        apply();
+        system.addEventListener("change", apply);
+      })();
+    </script><link rel="stylesheet" href="/_astro/BaseLayout.DcKncCn2.css"><link rel="stylesheet" href="/_astro/Shell.C_apbIdw.css"></head><body><a class="dw-skip" href="#main">Skip to content</a><header class="dw-header"><div class="dw-header__in"><a class="dw-brand" href="/"><img src="/assets/logo.svg" alt="" width="40" height="40"><span>Data Wise Makers</span></a><nav class="dw-nav" aria-label="Main"><a href="/ui-kit/">Components</a><a href="/tools/">Tools</a><a href="/formula-reference/">Formulas</a><a href="/blog/" aria-current="page">Blog</a><a href="#about">About us</a></nav><div class="dw-header__tools"><button type="button" class="dw-tool dw-search-btn" data-search-open aria-label="Search" aria-keyshortcuts="Control+K Meta+K"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg><span>Search</span></button><button type="button" class="dw-tool" data-theme-toggle aria-label="Switch between light and dark"><svg class="is-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"></path></svg><svg class="is-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"></path></svg></button><button type="button" class="dw-tool dw-menu-btn" popovertarget="dw-menu">Menu</button></div></div><nav class="dw-menu" id="dw-menu" popover aria-label="Menu"><a href="/ui-kit/">Components</a><a href="/tools/">Tools</a><a href="/formula-reference/">Formulas</a><a href="/blog/" aria-current="page">Blog</a><a href="#about">About us</a></nav></header><main id="main" tabindex="-1"><article class="article"><header class="article__top"><a href="/blog/" class="back"><span aria-hidden="true">&larr;</span> All articles</a><h1 class="page-title">5 prompt habits that work in any AI chat</h1><p class="meta"><time datetime="2026-11-24T00:00:00.000Z">24 Nov 2026</time>, 3 min read. AI, Prompting, ChatGPT, Claude, Gemini</p></header><div class="post-content"><p>ChatGPT, Claude, Gemini and Copilot are all different, but they have one thing in common: <strong>the answer is only as good as the question</strong>. Most bad answers come from short prompts that leave the AI guessing.</p>
+<p>These five habits work in every AI chat we use. The examples come from data and app work, but the habits work for anything.</p>
+<h2 id="1-give-context-first">1. Give context first</h2>
+<p>The AI doesn’t know your project. Tell it who you are, what tool you’re using and what you already have.</p>
+<p><strong>Instead of:</strong></p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>Write a measure for sales growth.</span></span></code></pre>
+<p><strong>Try:</strong></p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>I'm building a Power BI report. My model has a Sales table with</span></span>
+<span class="line"><span>[Amount] and a Date table marked as a date table.</span></span>
+<span class="line"><span>I already have the measure [Total Sales].</span></span>
+<span class="line"><span>Write a measure for year-over-year sales growth in %.</span></span></code></pre>
+<p>The second prompt is longer, but you get a measure that fits your model on the first try.</p>
+<h2 id="2-say-what-the-answer-should-look-like">2. Say what the answer should look like</h2>
+<p>Tell it the format you want back: “only the code”, “a table with three columns”, “a numbered list of steps”, “YAML I can paste into Power Apps”. If you don’t, you often get a long explanation with the useful part hidden in the middle.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>Reply with only the DAX measure in one code block, then one line</span></span>
+<span class="line"><span>explaining how it works.</span></span></code></pre>
+<h2 id="3-set-your-rules">3. Set your rules</h2>
+<p>Every team has its own way of working. Put your rules in the prompt so you don’t have to fix the same things every time.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>Rules:</span></span>
+<span class="line"><span>- Use VAR variables and end with a _Result variable</span></span>
+<span class="line"><span>- Use DIVIDE instead of the / operator</span></span>
+<span class="line"><span>- Name measures in Title Case without underscores</span></span></code></pre>
+<p>Tip: keep your rules in a note and paste them at the start of each new chat. Some AI chats also let you save them as custom instructions or project instructions.</p>
+<h2 id="4-let-it-ask-questions-and-check-itself">4. Let it ask questions and check itself</h2>
+<p>AI tools tend to guess instead of asking. You can change that with one line:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>Before you answer, ask me up to three questions if anything is unclear.</span></span>
+<span class="line"><span>After the answer, list any assumptions you made.</span></span></code></pre>
+<p>The list of assumptions is often the most useful part. It shows you exactly where the answer might not fit your case.</p>
+<h2 id="5-keep-going-in-the-same-chat">5. Keep going in the same chat</h2>
+<p>The first answer is a draft. Stay in the same conversation and refine it:</p>
+<ul>
+<li>Paste the <strong>exact error message</strong> back, word for word. “It doesn’t work” gives the AI nothing to go on.</li>
+<li>Say what’s wrong and what you expected: “The total row shows 0%, it should show the overall growth.”</li>
+<li>Ask for one change at a time, so you can see what each change did.</li>
+</ul>
+<h2 id="a-template-you-can-copy">A template you can copy</h2>
+<p>Put the five habits together and you get a prompt you can reuse for almost anything:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>Context:</span></span>
+<span class="line"><span>I'm working in [tool]. [Describe your data, app or project in 2-3 sentences.]</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Task:</span></span>
+<span class="line"><span>[What you want, in one sentence.]</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Answer format:</span></span>
+<span class="line"><span>[e.g. only the code in one code block / a numbered list / a table]</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Rules:</span></span>
+<span class="line"><span>- [Your rule 1]</span></span>
+<span class="line"><span>- [Your rule 2]</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Before you answer, ask me up to three questions if anything is unclear.</span></span>
+<span class="line"><span>After the answer, list any assumptions you made.</span></span></code></pre>
+<h2 id="two-things-to-always-do">Two things to always do</h2>
+<ul>
+<li><strong>Test the result.</strong> AI answers can look right and still be wrong. Run the code, check the numbers against a value you know, and read it before you use it.</li>
+<li><strong>Protect your data.</strong> Don’t paste customer data, passwords or confidential numbers into an AI chat. Use made-up sample data and column names instead, and follow your company’s AI policy.</li>
+</ul>
+<p>Want ready-made prompts? Our <a href="/power-bi-prompts/">Power BI prompts</a> use these habits, so you can copy one and get a working visual.</p>
+</div><footer class="article__end"><a href="/blog/" class="more">Read more articles</a></footer></article></main><footer class="dw-footer" id="about"><div class="dw-footer__in"><div class="dw-footer__about"><h2>Built by makers, for makers</h2><p>We’re a team of developers who build with AI, Power BI, Microsoft Fabric and the Power Platform. Everything here is something we built and use in real projects, shared so you can skip the boring parts.</p></div><nav class="dw-footer__links" aria-label="Footer"><a href="/ui-kit/">Components</a><a href="/tools/">Tools</a><a href="/formula-reference/">Formulas</a><a href="/blog/">Blog</a><a href="/feed.xml">RSS</a></nav><p class="dw-footer__legal">© 2026 Data Wise Makers. The tools run in your browser: nothing you type into them leaves your device. Not affiliated with Microsoft. Product names are trademarks of Microsoft Corporation, and the product icons are Microsoft’s official Power Platform icons, shown only to say which product a tool works with.</p></div></footer><dialog class="sitesearch" id="site-search" aria-label="Search the site"><div class="sitesearch__bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg><input id="search-q" type="search" placeholder="Search components, formulas and tools" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="search-results" aria-autocomplete="list" aria-label="Search"><button type="button" class="sitesearch__close" data-search-close>Close</button></div><ul id="search-results" class="sitesearch__results" role="listbox" aria-label="Results"></ul><p class="sitesearch__count" aria-live="polite"></p></dialog><div id="sr-status" class="dw-sr" aria-live="polite"></div><script type="module" src="/_astro/Shell.astro_astro_type_script_index_0_lang.BAXSlLKl.js"></script></body></html><script type="module">document.querySelectorAll(`.post-content pre`).forEach(e=>{let t=document.createElement(`div`);t.className=`code-wrap`,e.replaceWith(t);let n=document.createElement(`button`);n.type=`button`,n.className=`dw-copy`,n.dataset.copy=e.innerText;for(let e of[`Copy`,`Copied`]){let t=document.createElement(`span`);t.textContent=e,n.append(t)}t.append(n,e)});</script>

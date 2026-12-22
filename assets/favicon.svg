@@ -1,0 +1,8 @@
+<!-- Browser tab icon: Linked DW with thicker lines so it stays clear at 16 px -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0a1931"/>
+  <path d="M10 13v38" stroke="#f97316" stroke-width="7" stroke-linecap="round"/>
+  <path d="M10 13h9a19 19 0 0 1 17 11" fill="none" stroke="#f97316" stroke-width="7" stroke-linecap="round"/>
+  <path d="M10 51h9a19 19 0 0 0 10-3" fill="none" stroke="#f97316" stroke-width="7" stroke-linecap="round"/>
+  <polyline points="25,23 32,49 40,30 47,49 55,14" fill="none" stroke="#60a5fa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
